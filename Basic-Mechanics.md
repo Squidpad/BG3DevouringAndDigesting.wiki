@@ -25,3 +25,6 @@ Upon swallowing another creature, a few new actions will also be granted to you.
 **Flex Belly**: Lets you use your action to damage every prey you have lethally swallowed. 
 **Absorb**: Absorbs any fully digested prey, adding their items to your inventory, and removing any remains of them from inside you.
 **Switch to Lethal**: Selecting this will let you choose a **locus**; any prey in that **locus** will start being digested.
+
+***
+Much of what is here can be configured in the MCM; looking through the options there should be the first thing you do.
