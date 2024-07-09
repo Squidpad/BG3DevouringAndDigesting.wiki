@@ -1,0 +1,3 @@
+The first step to getting things working is to open the MCM (which can be done from the pause screen), navigating to the "Reading Check" tab, and asserting that you have read this wiki. If you do not do this, the mod will not work. This will also add a "Start Here" tab to the MCM that will allow you to get the "potion" items that enable most of the mod's features.
+
+Once you've done that, you can use the potions to give your party members various forms of vore, as well as a few other notable abilities.
