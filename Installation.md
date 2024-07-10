@@ -8,3 +8,5 @@ All of the necessary instructions are on that page. "BG3ModManager_Latest.zip" i
 Without the MCM, you won't be able to configure the mod at all, or access a significant portion of the content.
 
 Once you have all 3 of these requirements, simply install this mod like any other, and ensure it is as close to the bottom of your load order as possible.
+
+While not a requirement, I recommend also installing [Stacking Carry Weight](https://www.nexusmods.com/baldursgate3/mods/7081), as it will allow you to apply multiple carry weight buffs, which will allow you to swallow more and larger prey.
